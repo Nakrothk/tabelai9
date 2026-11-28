@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-28T13:31:33.121Z",
+  "generatedAt": "2026-11-28T21:18:11.878Z",
   "sourceFile": "google-sheets-download.xlsx",
   "categories": {
     "E": {
@@ -9,13 +9,13 @@
           "id": "e-isadora-freitas",
           "name": "Isadora Freitas",
           "category": "E",
-          "stagesPlayed": 3,
-          "bonusPoints": 35,
-          "gamesPoints": 190,
-          "wins": 12,
-          "points": 225,
+          "stagesPlayed": 4,
+          "bonusPoints": 65,
+          "gamesPoints": 230,
+          "wins": 16,
+          "points": 295,
           "position": 1,
-          "previousPosition": 2,
+          "previousPosition": 1,
           "stages": [
             {
               "stageIndex": 1,
@@ -43,88 +43,15 @@
               "pontos": 70,
               "cumulativeTotal": 225,
               "position": 1
-            }
-          ]
-        },
-        {
-          "id": "e-rafa-bedin",
-          "name": "Rafa Bedin",
-          "category": "E",
-          "stagesPlayed": 3,
-          "bonusPoints": 35,
-          "gamesPoints": 170,
-          "wins": 12,
-          "points": 205,
-          "position": 2,
-          "previousPosition": 3,
-          "stages": [
-            {
-              "stageIndex": 1,
-              "played": true,
-              "resultado": 12,
-              "vitorias": 1,
-              "pontos": 20,
-              "cumulativeTotal": 20,
-              "position": 6
             },
             {
-              "stageIndex": 2,
-              "played": true,
-              "resultado": 31,
-              "vitorias": 6,
-              "pontos": 100,
-              "cumulativeTotal": 135,
-              "position": 3
-            },
-            {
-              "stageIndex": 3,
-              "played": true,
-              "resultado": 25,
-              "vitorias": 5,
-              "pontos": 50,
-              "cumulativeTotal": 205,
-              "position": 2
-            }
-          ]
-        },
-        {
-          "id": "e-monica-flenik",
-          "name": "Mônica Flenik",
-          "category": "E",
-          "stagesPlayed": 3,
-          "bonusPoints": 35,
-          "gamesPoints": 140,
-          "wins": 11,
-          "points": 175,
-          "position": 3,
-          "previousPosition": 1,
-          "stages": [
-            {
-              "stageIndex": 1,
-              "played": true,
-              "resultado": 16,
-              "vitorias": 4,
-              "pontos": 50,
-              "cumulativeTotal": 50,
-              "position": 3
-            },
-            {
-              "stageIndex": 2,
+              "stageIndex": 4,
               "played": true,
               "resultado": 29,
               "vitorias": 4,
-              "pontos": 70,
-              "cumulativeTotal": 135,
+              "pontos": 40,
+              "cumulativeTotal": 295,
               "position": 1
-            },
-            {
-              "stageIndex": 3,
-              "played": true,
-              "resultado": 20,
-              "vitorias": 3,
-              "pontos": 20,
-              "cumulativeTotal": 175,
-              "position": 3
             }
           ]
         },
@@ -132,12 +59,12 @@
           "id": "e-regina-kuradomi",
           "name": "Regina Kuradomi",
           "category": "E",
-          "stagesPlayed": 3,
-          "bonusPoints": 35,
-          "gamesPoints": 130,
-          "wins": 8,
-          "points": 165,
-          "position": 4,
+          "stagesPlayed": 4,
+          "bonusPoints": 65,
+          "gamesPoints": 200,
+          "wins": 14,
+          "points": 265,
+          "position": 2,
           "previousPosition": 4,
           "stages": [
             {
@@ -166,170 +93,115 @@
               "pontos": 20,
               "cumulativeTotal": 165,
               "position": 4
+            },
+            {
+              "stageIndex": 4,
+              "played": true,
+              "resultado": 30,
+              "vitorias": 6,
+              "pontos": 70,
+              "cumulativeTotal": 265,
+              "position": 2
             }
           ]
         },
         {
-          "id": "e-nilsilene-yoshizawa",
-          "name": "Nilsilene Yoshizawa",
+          "id": "e-monica-flenik",
+          "name": "Mônica Flenik",
           "category": "E",
-          "stagesPlayed": 1,
-          "bonusPoints": 0,
-          "gamesPoints": 100,
-          "wins": 5,
-          "points": 100,
-          "position": 5,
-          "previousPosition": null,
+          "stagesPlayed": 4,
+          "bonusPoints": 65,
+          "gamesPoints": 160,
+          "wins": 13,
+          "points": 225,
+          "position": 3,
+          "previousPosition": 3,
           "stages": [
             {
               "stageIndex": 1,
-              "played": false,
-              "resultado": 0,
-              "vitorias": 0,
-              "pontos": 0,
-              "cumulativeTotal": 0,
-              "position": null
-            },
-            {
-              "stageIndex": 2,
-              "played": false,
-              "resultado": 0,
-              "vitorias": 0,
-              "pontos": 0,
-              "cumulativeTotal": 0,
-              "position": null
-            },
-            {
-              "stageIndex": 3,
               "played": true,
-              "resultado": 35,
-              "vitorias": 5,
-              "pontos": 100,
-              "cumulativeTotal": 100,
-              "position": 5
-            }
-          ]
-        },
-        {
-          "id": "e-carolina-agottani",
-          "name": "Carolina Agottani",
-          "category": "E",
-          "stagesPlayed": 1,
-          "bonusPoints": 0,
-          "gamesPoints": 50,
-          "wins": 4,
-          "points": 50,
-          "position": 6,
-          "previousPosition": 5,
-          "stages": [
-            {
-              "stageIndex": 1,
-              "played": false,
-              "resultado": 0,
-              "vitorias": 0,
-              "pontos": 0,
-              "cumulativeTotal": 0,
-              "position": null
-            },
-            {
-              "stageIndex": 2,
-              "played": true,
-              "resultado": 27,
+              "resultado": 16,
               "vitorias": 4,
               "pontos": 50,
               "cumulativeTotal": 50,
-              "position": 5
+              "position": 3
+            },
+            {
+              "stageIndex": 2,
+              "played": true,
+              "resultado": 29,
+              "vitorias": 4,
+              "pontos": 70,
+              "cumulativeTotal": 135,
+              "position": 1
             },
             {
               "stageIndex": 3,
-              "played": false,
-              "resultado": 0,
-              "vitorias": 0,
-              "pontos": 0,
-              "cumulativeTotal": 50,
-              "position": 6
+              "played": true,
+              "resultado": 20,
+              "vitorias": 3,
+              "pontos": 20,
+              "cumulativeTotal": 175,
+              "position": 3
+            },
+            {
+              "stageIndex": 4,
+              "played": true,
+              "resultado": 20,
+              "vitorias": 2,
+              "pontos": 20,
+              "cumulativeTotal": 225,
+              "position": 3
             }
           ]
         },
         {
-          "id": "e-eliane-alves",
-          "name": "Eliane Alves",
+          "id": "e-rafa-bedin",
+          "name": "Rafa Bedin",
           "category": "E",
-          "stagesPlayed": 1,
-          "bonusPoints": 0,
-          "gamesPoints": 40,
-          "wins": 3,
-          "points": 40,
-          "position": 7,
-          "previousPosition": null,
+          "stagesPlayed": 3,
+          "bonusPoints": 35,
+          "gamesPoints": 170,
+          "wins": 12,
+          "points": 205,
+          "position": 4,
+          "previousPosition": 2,
           "stages": [
             {
               "stageIndex": 1,
-              "played": false,
-              "resultado": 0,
-              "vitorias": 0,
-              "pontos": 0,
-              "cumulativeTotal": 0,
-              "position": null
+              "played": true,
+              "resultado": 12,
+              "vitorias": 1,
+              "pontos": 20,
+              "cumulativeTotal": 20,
+              "position": 6
             },
             {
               "stageIndex": 2,
-              "played": false,
-              "resultado": 0,
-              "vitorias": 0,
-              "pontos": 0,
-              "cumulativeTotal": 0,
-              "position": null
+              "played": true,
+              "resultado": 31,
+              "vitorias": 6,
+              "pontos": 100,
+              "cumulativeTotal": 135,
+              "position": 3
             },
             {
               "stageIndex": 3,
               "played": true,
               "resultado": 25,
-              "vitorias": 3,
-              "pontos": 40,
-              "cumulativeTotal": 40,
-              "position": 7
-            }
-          ]
-        },
-        {
-          "id": "e-bruna-vendruscolo",
-          "name": "Bruna Vendruscolo",
-          "category": "E",
-          "stagesPlayed": 1,
-          "bonusPoints": 0,
-          "gamesPoints": 40,
-          "wins": 2,
-          "points": 40,
-          "position": 8,
-          "previousPosition": 6,
-          "stages": [
+              "vitorias": 5,
+              "pontos": 50,
+              "cumulativeTotal": 205,
+              "position": 2
+            },
             {
-              "stageIndex": 1,
-              "played": true,
-              "resultado": 14,
-              "vitorias": 2,
-              "pontos": 40,
-              "cumulativeTotal": 40,
+              "stageIndex": 4,
+              "played": false,
+              "resultado": 0,
+              "vitorias": 0,
+              "pontos": 0,
+              "cumulativeTotal": 205,
               "position": 4
-            },
-            {
-              "stageIndex": 2,
-              "played": false,
-              "resultado": 0,
-              "vitorias": 0,
-              "pontos": 0,
-              "cumulativeTotal": 40,
-              "position": 6
-            },
-            {
-              "stageIndex": 3,
-              "played": false,
-              "resultado": 0,
-              "vitorias": 0,
-              "pontos": 0,
-              "cumulativeTotal": 40,
-              "position": 8
             }
           ]
         },
@@ -337,13 +209,13 @@
           "id": "e-marina-perez",
           "name": "Marina Perez",
           "category": "E",
-          "stagesPlayed": 2,
-          "bonusPoints": 15,
-          "gamesPoints": 20,
-          "wins": 6,
-          "points": 35,
-          "position": 9,
-          "previousPosition": 7,
+          "stagesPlayed": 3,
+          "bonusPoints": 35,
+          "gamesPoints": 70,
+          "wins": 10,
+          "points": 105,
+          "position": 5,
+          "previousPosition": 9,
           "stages": [
             {
               "stageIndex": 1,
@@ -371,6 +243,115 @@
               "pontos": 0,
               "cumulativeTotal": 35,
               "position": 9
+            },
+            {
+              "stageIndex": 4,
+              "played": true,
+              "resultado": 29,
+              "vitorias": 4,
+              "pontos": 50,
+              "cumulativeTotal": 105,
+              "position": 5
+            }
+          ]
+        },
+        {
+          "id": "e-lais-duarte",
+          "name": "Laís Duarte",
+          "category": "E",
+          "stagesPlayed": 1,
+          "bonusPoints": 0,
+          "gamesPoints": 100,
+          "wins": 6,
+          "points": 100,
+          "position": 6,
+          "previousPosition": null,
+          "stages": [
+            {
+              "stageIndex": 1,
+              "played": false,
+              "resultado": 0,
+              "vitorias": 0,
+              "pontos": 0,
+              "cumulativeTotal": 0,
+              "position": null
+            },
+            {
+              "stageIndex": 2,
+              "played": false,
+              "resultado": 0,
+              "vitorias": 0,
+              "pontos": 0,
+              "cumulativeTotal": 0,
+              "position": null
+            },
+            {
+              "stageIndex": 3,
+              "played": false,
+              "resultado": 0,
+              "vitorias": 0,
+              "pontos": 0,
+              "cumulativeTotal": 0,
+              "position": null
+            },
+            {
+              "stageIndex": 4,
+              "played": true,
+              "resultado": 34,
+              "vitorias": 6,
+              "pontos": 100,
+              "cumulativeTotal": 100,
+              "position": 6
+            }
+          ]
+        },
+        {
+          "id": "e-nilsilene-yoshizawa",
+          "name": "Nilsilene Yoshizawa",
+          "category": "E",
+          "stagesPlayed": 1,
+          "bonusPoints": 0,
+          "gamesPoints": 100,
+          "wins": 5,
+          "points": 100,
+          "position": 7,
+          "previousPosition": 5,
+          "stages": [
+            {
+              "stageIndex": 1,
+              "played": false,
+              "resultado": 0,
+              "vitorias": 0,
+              "pontos": 0,
+              "cumulativeTotal": 0,
+              "position": null
+            },
+            {
+              "stageIndex": 2,
+              "played": false,
+              "resultado": 0,
+              "vitorias": 0,
+              "pontos": 0,
+              "cumulativeTotal": 0,
+              "position": null
+            },
+            {
+              "stageIndex": 3,
+              "played": true,
+              "resultado": 35,
+              "vitorias": 5,
+              "pontos": 100,
+              "cumulativeTotal": 100,
+              "position": 5
+            },
+            {
+              "stageIndex": 4,
+              "played": false,
+              "resultado": 0,
+              "vitorias": 0,
+              "pontos": 0,
+              "cumulativeTotal": 100,
+              "position": 7
             }
           ]
         },
@@ -378,13 +359,13 @@
           "id": "e-fran-santos",
           "name": "Fran Santos",
           "category": "E",
-          "stagesPlayed": 1,
-          "bonusPoints": 0,
-          "gamesPoints": 20,
-          "wins": 3,
-          "points": 20,
-          "position": 10,
-          "previousPosition": null,
+          "stagesPlayed": 2,
+          "bonusPoints": 15,
+          "gamesPoints": 40,
+          "wins": 5,
+          "points": 55,
+          "position": 8,
+          "previousPosition": 10,
           "stages": [
             {
               "stageIndex": 1,
@@ -412,88 +393,15 @@
               "pontos": 20,
               "cumulativeTotal": 20,
               "position": 10
-            }
-          ]
-        },
-        {
-          "id": "e-wendy-andretta",
-          "name": "Wendy Andretta",
-          "category": "E",
-          "stagesPlayed": 1,
-          "bonusPoints": 0,
-          "gamesPoints": 20,
-          "wins": 3,
-          "points": 20,
-          "position": 11,
-          "previousPosition": 8,
-          "stages": [
-            {
-              "stageIndex": 1,
-              "played": false,
-              "resultado": 0,
-              "vitorias": 0,
-              "pontos": 0,
-              "cumulativeTotal": 0,
-              "position": null
             },
             {
-              "stageIndex": 2,
+              "stageIndex": 4,
               "played": true,
-              "resultado": 21,
-              "vitorias": 3,
+              "resultado": 23,
+              "vitorias": 2,
               "pontos": 20,
-              "cumulativeTotal": 20,
+              "cumulativeTotal": 55,
               "position": 8
-            },
-            {
-              "stageIndex": 3,
-              "played": false,
-              "resultado": 0,
-              "vitorias": 0,
-              "pontos": 0,
-              "cumulativeTotal": 20,
-              "position": 11
-            }
-          ]
-        },
-        {
-          "id": "e-camilly-da-silva",
-          "name": "Camilly da Silva",
-          "category": "E",
-          "stagesPlayed": 1,
-          "bonusPoints": 0,
-          "gamesPoints": 20,
-          "wins": 1,
-          "points": 20,
-          "position": 12,
-          "previousPosition": 9,
-          "stages": [
-            {
-              "stageIndex": 1,
-              "played": false,
-              "resultado": 0,
-              "vitorias": 0,
-              "pontos": 0,
-              "cumulativeTotal": 0,
-              "position": null
-            },
-            {
-              "stageIndex": 2,
-              "played": true,
-              "resultado": 15,
-              "vitorias": 1,
-              "pontos": 20,
-              "cumulativeTotal": 20,
-              "position": 9
-            },
-            {
-              "stageIndex": 3,
-              "played": false,
-              "resultado": 0,
-              "vitorias": 0,
-              "pontos": 0,
-              "cumulativeTotal": 20,
-              "position": 12
             }
           ]
         },
@@ -501,13 +409,13 @@
           "id": "e-eraildes-da-silva",
           "name": "Eraildes da Silva",
           "category": "E",
-          "stagesPlayed": 1,
-          "bonusPoints": 0,
-          "gamesPoints": 20,
-          "wins": 1,
-          "points": 20,
-          "position": 13,
-          "previousPosition": null,
+          "stagesPlayed": 2,
+          "bonusPoints": 15,
+          "gamesPoints": 40,
+          "wins": 3,
+          "points": 55,
+          "position": 9,
+          "previousPosition": 13,
           "stages": [
             {
               "stageIndex": 1,
@@ -535,6 +443,315 @@
               "pontos": 20,
               "cumulativeTotal": 20,
               "position": 13
+            },
+            {
+              "stageIndex": 4,
+              "played": true,
+              "resultado": 13,
+              "vitorias": 2,
+              "pontos": 20,
+              "cumulativeTotal": 55,
+              "position": 9
+            }
+          ]
+        },
+        {
+          "id": "e-carolina-agottani",
+          "name": "Carolina Agottani",
+          "category": "E",
+          "stagesPlayed": 1,
+          "bonusPoints": 0,
+          "gamesPoints": 50,
+          "wins": 4,
+          "points": 50,
+          "position": 10,
+          "previousPosition": 6,
+          "stages": [
+            {
+              "stageIndex": 1,
+              "played": false,
+              "resultado": 0,
+              "vitorias": 0,
+              "pontos": 0,
+              "cumulativeTotal": 0,
+              "position": null
+            },
+            {
+              "stageIndex": 2,
+              "played": true,
+              "resultado": 27,
+              "vitorias": 4,
+              "pontos": 50,
+              "cumulativeTotal": 50,
+              "position": 5
+            },
+            {
+              "stageIndex": 3,
+              "played": false,
+              "resultado": 0,
+              "vitorias": 0,
+              "pontos": 0,
+              "cumulativeTotal": 50,
+              "position": 6
+            },
+            {
+              "stageIndex": 4,
+              "played": false,
+              "resultado": 0,
+              "vitorias": 0,
+              "pontos": 0,
+              "cumulativeTotal": 50,
+              "position": 10
+            }
+          ]
+        },
+        {
+          "id": "e-eliane-alves",
+          "name": "Eliane Alves",
+          "category": "E",
+          "stagesPlayed": 1,
+          "bonusPoints": 0,
+          "gamesPoints": 40,
+          "wins": 3,
+          "points": 40,
+          "position": 11,
+          "previousPosition": 7,
+          "stages": [
+            {
+              "stageIndex": 1,
+              "played": false,
+              "resultado": 0,
+              "vitorias": 0,
+              "pontos": 0,
+              "cumulativeTotal": 0,
+              "position": null
+            },
+            {
+              "stageIndex": 2,
+              "played": false,
+              "resultado": 0,
+              "vitorias": 0,
+              "pontos": 0,
+              "cumulativeTotal": 0,
+              "position": null
+            },
+            {
+              "stageIndex": 3,
+              "played": true,
+              "resultado": 25,
+              "vitorias": 3,
+              "pontos": 40,
+              "cumulativeTotal": 40,
+              "position": 7
+            },
+            {
+              "stageIndex": 4,
+              "played": false,
+              "resultado": 0,
+              "vitorias": 0,
+              "pontos": 0,
+              "cumulativeTotal": 40,
+              "position": 11
+            }
+          ]
+        },
+        {
+          "id": "e-bruna-vendruscolo",
+          "name": "Bruna Vendruscolo",
+          "category": "E",
+          "stagesPlayed": 1,
+          "bonusPoints": 0,
+          "gamesPoints": 40,
+          "wins": 2,
+          "points": 40,
+          "position": 12,
+          "previousPosition": 8,
+          "stages": [
+            {
+              "stageIndex": 1,
+              "played": true,
+              "resultado": 14,
+              "vitorias": 2,
+              "pontos": 40,
+              "cumulativeTotal": 40,
+              "position": 4
+            },
+            {
+              "stageIndex": 2,
+              "played": false,
+              "resultado": 0,
+              "vitorias": 0,
+              "pontos": 0,
+              "cumulativeTotal": 40,
+              "position": 6
+            },
+            {
+              "stageIndex": 3,
+              "played": false,
+              "resultado": 0,
+              "vitorias": 0,
+              "pontos": 0,
+              "cumulativeTotal": 40,
+              "position": 8
+            },
+            {
+              "stageIndex": 4,
+              "played": false,
+              "resultado": 0,
+              "vitorias": 0,
+              "pontos": 0,
+              "cumulativeTotal": 40,
+              "position": 12
+            }
+          ]
+        },
+        {
+          "id": "e-wendy-andretta",
+          "name": "Wendy Andretta",
+          "category": "E",
+          "stagesPlayed": 1,
+          "bonusPoints": 0,
+          "gamesPoints": 20,
+          "wins": 3,
+          "points": 20,
+          "position": 13,
+          "previousPosition": 11,
+          "stages": [
+            {
+              "stageIndex": 1,
+              "played": false,
+              "resultado": 0,
+              "vitorias": 0,
+              "pontos": 0,
+              "cumulativeTotal": 0,
+              "position": null
+            },
+            {
+              "stageIndex": 2,
+              "played": true,
+              "resultado": 21,
+              "vitorias": 3,
+              "pontos": 20,
+              "cumulativeTotal": 20,
+              "position": 8
+            },
+            {
+              "stageIndex": 3,
+              "played": false,
+              "resultado": 0,
+              "vitorias": 0,
+              "pontos": 0,
+              "cumulativeTotal": 20,
+              "position": 11
+            },
+            {
+              "stageIndex": 4,
+              "played": false,
+              "resultado": 0,
+              "vitorias": 0,
+              "pontos": 0,
+              "cumulativeTotal": 20,
+              "position": 13
+            }
+          ]
+        },
+        {
+          "id": "e-salete-brandalise",
+          "name": "Salete Brandalise",
+          "category": "E",
+          "stagesPlayed": 1,
+          "bonusPoints": 0,
+          "gamesPoints": 20,
+          "wins": 2,
+          "points": 20,
+          "position": 14,
+          "previousPosition": null,
+          "stages": [
+            {
+              "stageIndex": 1,
+              "played": false,
+              "resultado": 0,
+              "vitorias": 0,
+              "pontos": 0,
+              "cumulativeTotal": 0,
+              "position": null
+            },
+            {
+              "stageIndex": 2,
+              "played": false,
+              "resultado": 0,
+              "vitorias": 0,
+              "pontos": 0,
+              "cumulativeTotal": 0,
+              "position": null
+            },
+            {
+              "stageIndex": 3,
+              "played": false,
+              "resultado": 0,
+              "vitorias": 0,
+              "pontos": 0,
+              "cumulativeTotal": 0,
+              "position": null
+            },
+            {
+              "stageIndex": 4,
+              "played": true,
+              "resultado": 18,
+              "vitorias": 2,
+              "pontos": 20,
+              "cumulativeTotal": 20,
+              "position": 14
+            }
+          ]
+        },
+        {
+          "id": "e-camilly-da-silva",
+          "name": "Camilly da Silva",
+          "category": "E",
+          "stagesPlayed": 1,
+          "bonusPoints": 0,
+          "gamesPoints": 20,
+          "wins": 1,
+          "points": 20,
+          "position": 15,
+          "previousPosition": 12,
+          "stages": [
+            {
+              "stageIndex": 1,
+              "played": false,
+              "resultado": 0,
+              "vitorias": 0,
+              "pontos": 0,
+              "cumulativeTotal": 0,
+              "position": null
+            },
+            {
+              "stageIndex": 2,
+              "played": true,
+              "resultado": 15,
+              "vitorias": 1,
+              "pontos": 20,
+              "cumulativeTotal": 20,
+              "position": 9
+            },
+            {
+              "stageIndex": 3,
+              "played": false,
+              "resultado": 0,
+              "vitorias": 0,
+              "pontos": 0,
+              "cumulativeTotal": 20,
+              "position": 12
+            },
+            {
+              "stageIndex": 4,
+              "played": false,
+              "resultado": 0,
+              "vitorias": 0,
+              "pontos": 0,
+              "cumulativeTotal": 20,
+              "position": 15
             }
           ]
         },
@@ -547,8 +764,8 @@
           "gamesPoints": 20,
           "wins": 0,
           "points": 20,
-          "position": 14,
-          "previousPosition": 10,
+          "position": 16,
+          "previousPosition": 14,
           "stages": [
             {
               "stageIndex": 1,
@@ -576,6 +793,15 @@
               "pontos": 0,
               "cumulativeTotal": 20,
               "position": 14
+            },
+            {
+              "stageIndex": 4,
+              "played": false,
+              "resultado": 0,
+              "vitorias": 0,
+              "pontos": 0,
+              "cumulativeTotal": 20,
+              "position": 16
             }
           ]
         },
@@ -588,8 +814,8 @@
           "gamesPoints": 20,
           "wins": 0,
           "points": 20,
-          "position": 15,
-          "previousPosition": 11,
+          "position": 17,
+          "previousPosition": 15,
           "stages": [
             {
               "stageIndex": 1,
@@ -617,6 +843,15 @@
               "pontos": 0,
               "cumulativeTotal": 20,
               "position": 15
+            },
+            {
+              "stageIndex": 4,
+              "played": false,
+              "resultado": 0,
+              "vitorias": 0,
+              "pontos": 0,
+              "cumulativeTotal": 20,
+              "position": 17
             }
           ]
         }
@@ -843,11 +1078,85 @@
               "position": 8
             }
           ]
+        },
+        {
+          "id": "E4",
+          "category": "E",
+          "index": 4,
+          "label": "Etapa 4",
+          "date": "28/11",
+          "hasData": true,
+          "ranking": [
+            {
+              "playerId": "e-lais-duarte",
+              "name": "Laís Duarte",
+              "resultado": 34,
+              "vitorias": 6,
+              "pontos": 100,
+              "position": 1
+            },
+            {
+              "playerId": "e-regina-kuradomi",
+              "name": "Regina Kuradomi",
+              "resultado": 30,
+              "vitorias": 6,
+              "pontos": 70,
+              "position": 2
+            },
+            {
+              "playerId": "e-marina-perez",
+              "name": "Marina Perez",
+              "resultado": 29,
+              "vitorias": 4,
+              "pontos": 50,
+              "position": 3
+            },
+            {
+              "playerId": "e-isadora-freitas",
+              "name": "Isadora Freitas",
+              "resultado": 29,
+              "vitorias": 4,
+              "pontos": 40,
+              "position": 4
+            },
+            {
+              "playerId": "e-fran-santos",
+              "name": "Fran Santos",
+              "resultado": 23,
+              "vitorias": 2,
+              "pontos": 20,
+              "position": 5
+            },
+            {
+              "playerId": "e-monica-flenik",
+              "name": "Mônica Flenik",
+              "resultado": 20,
+              "vitorias": 2,
+              "pontos": 20,
+              "position": 6
+            },
+            {
+              "playerId": "e-salete-brandalise",
+              "name": "Salete Brandalise",
+              "resultado": 18,
+              "vitorias": 2,
+              "pontos": 20,
+              "position": 7
+            },
+            {
+              "playerId": "e-eraildes-da-silva",
+              "name": "Eraildes da Silva",
+              "resultado": 13,
+              "vitorias": 2,
+              "pontos": 20,
+              "position": 8
+            }
+          ]
         }
       ],
       "leaderId": "e-isadora-freitas",
-      "risingPlayerId": "e-isadora-freitas",
-      "lastStageId": "E3"
+      "risingPlayerId": "e-marina-perez",
+      "lastStageId": "E4"
     },
     "D": {
       "category": "D",
@@ -857,10 +1166,10 @@
           "name": "Natália Urias",
           "category": "D",
           "stagesPlayed": 3,
-          "bonusPoints": 15,
+          "bonusPoints": 35,
           "gamesPoints": 220,
           "wins": 12,
-          "points": 235,
+          "points": 255,
           "position": 1,
           "previousPosition": 1,
           "stages": [
@@ -907,10 +1216,10 @@
           "name": "Talita Cantarella",
           "category": "D",
           "stagesPlayed": 3,
-          "bonusPoints": 15,
+          "bonusPoints": 35,
           "gamesPoints": 170,
           "wins": 11,
-          "points": 185,
+          "points": 205,
           "position": 2,
           "previousPosition": 2,
           "stages": [
@@ -957,10 +1266,10 @@
           "name": "Monique Chalupe",
           "category": "D",
           "stagesPlayed": 3,
-          "bonusPoints": 15,
+          "bonusPoints": 35,
           "gamesPoints": 160,
           "wins": 13,
-          "points": 175,
+          "points": 195,
           "position": 3,
           "previousPosition": 4,
           "stages": [
@@ -1007,10 +1316,10 @@
           "name": "Cris Favorito",
           "category": "D",
           "stagesPlayed": 2,
-          "bonusPoints": 0,
+          "bonusPoints": 15,
           "gamesPoints": 170,
           "wins": 10,
-          "points": 170,
+          "points": 185,
           "position": 4,
           "previousPosition": 7,
           "stages": [
@@ -1157,10 +1466,10 @@
           "name": "Martina Siqueira",
           "category": "D",
           "stagesPlayed": 3,
-          "bonusPoints": 15,
+          "bonusPoints": 35,
           "gamesPoints": 60,
           "wins": 9,
-          "points": 75,
+          "points": 95,
           "position": 7,
           "previousPosition": 8,
           "stages": [
@@ -1257,10 +1566,10 @@
           "name": "Vanessa Perez",
           "category": "D",
           "stagesPlayed": 2,
-          "bonusPoints": 0,
+          "bonusPoints": 15,
           "gamesPoints": 80,
           "wins": 7,
-          "points": 80,
+          "points": 95,
           "position": 9,
           "previousPosition": 12,
           "stages": [
@@ -1307,10 +1616,10 @@
           "name": "Manu Portas",
           "category": "D",
           "stagesPlayed": 2,
-          "bonusPoints": 0,
+          "bonusPoints": 15,
           "gamesPoints": 70,
           "wins": 8,
-          "points": 70,
+          "points": 85,
           "position": 10,
           "previousPosition": 10,
           "stages": [
