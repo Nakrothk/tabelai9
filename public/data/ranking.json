@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T11:59:59.680Z",
+  "generatedAt": "2026-12-02T10:44:29.871Z",
   "sourceFile": "google-sheets-download.xlsx",
   "categories": {
     "E": {
@@ -2318,8 +2318,8 @@
       "category": "C",
       "players": [
         {
-          "id": "c-tati-talamine",
-          "name": "Tati Talamine",
+          "id": "c-tati-talamini",
+          "name": "Tati Talamini",
           "category": "C",
           "stagesPlayed": 4,
           "bonusPoints": 65,
@@ -3034,8 +3034,8 @@
               "position": 7
             },
             {
-              "playerId": "c-tati-talamine",
-              "name": "Tati Talamine",
+              "playerId": "c-tati-talamini",
+              "name": "Tati Talamini",
               "resultado": 17,
               "vitorias": 0,
               "pontos": 20,
@@ -3108,8 +3108,8 @@
               "position": 7
             },
             {
-              "playerId": "c-tati-talamine",
-              "name": "Tati Talamine",
+              "playerId": "c-tati-talamini",
+              "name": "Tati Talamini",
               "resultado": 17,
               "vitorias": 2,
               "pontos": 20,
@@ -3126,8 +3126,8 @@
           "hasData": true,
           "ranking": [
             {
-              "playerId": "c-tati-talamine",
-              "name": "Tati Talamine",
+              "playerId": "c-tati-talamini",
+              "name": "Tati Talamini",
               "resultado": 31,
               "vitorias": 5,
               "pontos": 100,
@@ -3208,8 +3208,8 @@
               "position": 1
             },
             {
-              "playerId": "c-tati-talamine",
-              "name": "Tati Talamine",
+              "playerId": "c-tati-talamini",
+              "name": "Tati Talamini",
               "resultado": 27,
               "vitorias": 5,
               "pontos": 70,
@@ -3266,7 +3266,7 @@
           ]
         }
       ],
-      "leaderId": "c-tati-talamine",
+      "leaderId": "c-tati-talamini",
       "risingPlayerId": "c-helo-pugsley",
       "lastStageId": "C4"
     }
